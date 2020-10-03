@@ -13,7 +13,7 @@ If you want to create a new theme, the easiest way to do it is:
 
 If something goes wrong you can always reset both themes to their default state.
 
-You can also use this example to start creating your own there (it is the dark default theme).
+You can also use this example to start creating your own there (it's the default dark theme).
 
 ```
 {
