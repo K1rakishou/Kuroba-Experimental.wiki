@@ -49,7 +49,7 @@ You can also use this example to start creating your own there (it's the default
 
 Theme colors are represented as a hexadecimal ARGB values starting with "#" symbol (It can be omitted as well as the alpha).
 
-#### Color guide is here:
+#### Colors guide is here:
 
 https://github.com/K1rakishou/Kuroba-Experimental/blob/develop/docs/themes/new_theme_colors_1.png
 
