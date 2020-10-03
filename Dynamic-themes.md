@@ -17,17 +17,13 @@ You can also use this example to start creating your own there (it's the default
 
 ```
 {
-  "accent_color": "#ffe0224e",
-  "back_color": "#ff171616",
-  "bookmark_counter_has_replies_color": "#ffff4444",
-  "bookmark_counter_normal_color": "#ff33b5e5",
-  "bookmark_counter_not_watching_color": "#ff898989",
-  "divider_color": "#1effffff",
-  "error_color": "#ffff4444",
+  "name": "Kuroneko",
   "is_light_theme": false,
   "light_nav_bar": true,
   "light_status_bar": true,
-  "name": "Kuroneko",
+  "accent_color": "#ffe0224e",
+  "primary_color": "#ff090909",
+  "back_color": "#ff171616",
   "post_details_color": "#ff7b7b85",
   "post_highlight_quote_color": "#ff612c38",
   "post_highlighted_color": "#60947383",
@@ -40,10 +36,14 @@ You can also use this example to start creating your own there (it's the default
   "post_spoiler_reveal_text_color": "#ffffffff",
   "post_subject_color": "#ffd5a6bd",
   "post_unseen_label_color": "#ffbf3232",
-  "primary_color": "#ff090909",
   "text_color_hint": "#ff7b7b85",
   "text_color_primary": "#ffaeaed6",
-  "text_color_secondary": "#ff8c8ca1"
+  "text_color_secondary": "#ff8c8ca1",
+  "bookmark_counter_has_replies_color": "#ffff4444",
+  "bookmark_counter_normal_color": "#ff33b5e5",
+  "bookmark_counter_not_watching_color": "#ff898989",
+  "divider_color": "#1effffff",
+  "error_color": "#ffff4444"
 }
 ```
 
