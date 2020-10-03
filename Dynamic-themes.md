@@ -4,7 +4,7 @@ There are now only two theme: Light and Dark.
 By default the app already provides them.
 You can switch between them manually (by using "Switch to Light/Dark theme" catalog option) or you can just leave it to your system (only works on Android Q and above).
 
-If you want to create a new theme, the easiest way to do that is:
+If you want to create a new theme, the easiest way to do it is:
 
 - Go to settings -> Appearance -> Theme.
 - Export a default theme (light or dark).
