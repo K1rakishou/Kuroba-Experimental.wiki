@@ -47,7 +47,8 @@ You can also use this example to start creating your own theme (it's the default
 }
 ```
 
-Theme colors are represented as a hexadecimal ARGB values starting with "#" symbol (It can be omitted as well as the alpha).
+Theme colors are represented as a hexadecimal ARGB values starting with "#" symbol (It can be omitted as well as the alpha which will be defaulted to 0xff).
+Basically for color "#ff123abc" valid forms are: "#123abc", "123abc", "123ABC".
 
 #### Colors guide is here:
 
