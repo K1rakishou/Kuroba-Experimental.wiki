@@ -1,13 +1,13 @@
-#### All old themes were deleted because there is now possibility to create your own themes.
+## There is a set of user-created themes, you can find them [here](https://github.com/K1rakishou/Kuroba-Experimental/issues/203)
 
-There are now only two theme: Light and Dark. 
-By default the app already provides them.
-You can switch between them manually (by using "Switch to Light/Dark theme" catalog option) or you can just leave it to your system (only works on Android Q and above).
+By default, the app has only two themes: Light and Dark. 
 
-If you want to create a new theme, the easiest way to do it is:
+You can switch between them manually (by clicking the sun/moon icon in the drawer) or you can just leave it to your system (only works on Android Q and above and is disabled by default. To enable it back go to Settings -> Theme -> Click three dot menu -> Uncheck "Ignore system Day/Night mode").
+
+If you want to create your own theme, the easiest way to do it is:
 
 - Go to settings -> Appearance -> Theme.
-- Export a default theme (light or dark).
+- Export the default theme (light or dark).
 - Change colors/theme name/etc.
 - Import it back.
 
