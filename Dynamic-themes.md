@@ -9,9 +9,7 @@ If you want to create your own theme, the easiest way to do it is:
 - Go to settings -> Appearance -> Theme.
 - Export the default theme (light or dark).
 - Change colors/theme name/etc.
-- Import it back.
-
-If something goes wrong you can always reset both themes to their default state.
+- Import it back. (As of v0.5.X you can import it directly from clipboard, meaning you can copy the theme json and then click "Import from clipboard" in themes settings screen).
 
 You can also use this example to start creating your own theme (it's the default dark theme).
 
