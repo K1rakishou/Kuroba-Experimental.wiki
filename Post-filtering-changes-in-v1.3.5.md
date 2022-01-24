@@ -4,6 +4,6 @@ When you hide/remove (from now on "hide" means both hide or remove) a thread/pos
 
 What was the reason for the change? 
 1. Because of the introduction of new quote marks that point to hidden posts (Like ">>112233 (Hidden)" or ">>123456 (Removed)"). 
-2. It's now possible to unhide posts by clicking quotes pointing at them.
+2. It's now possible to unhide posts by clicking quotes pointing at them (also work in reply chain popups).
 3. It's now possible to hide a post which has no replies to it yet and mark it to automatically hide all future replies to that post.
 With previous solution doing that would unhide the whole post chains, not the individual posts. So the change was necessary. 
